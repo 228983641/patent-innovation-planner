@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利拟名与分类号匹配"
+  short_description: "依据项目交底及随包优先/预审分类号表拟定简短专利名称"
+  default_prompt: "Use $patent-innovation-planner to propose evidence-grounded patent titles and identify relevant entries in the bundled priority-review and pre-review classification materials."

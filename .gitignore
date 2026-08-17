@@ -1,0 +1,12 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Public releases must use explicitly named, audited files rather than accidental copies.
+*.bak
+*.orig
+
+# Keep working/rendering artifacts out of the repository.
+tmp/
+output/
